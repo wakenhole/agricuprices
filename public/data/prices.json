@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-14T09:25:18+00:00Z",
+  "updated_at": "2026-12-15T15:19:19+00:00Z",
   "is_sample": false,
   "exchange_rates": {
-    "AUD": 866,
-    "CNY": 198,
-    "EUR": 1434,
-    "GBP": 1717,
+    "AUD": 864,
+    "CNY": 200,
+    "EUR": 1440,
+    "GBP": 1721,
     "JPY": 8,
-    "USD": 1326
+    "USD": 1342
   },
   "items": {
     "tomato": {
@@ -25,11 +25,11 @@
           "fetched_at": "2026-04-22"
         },
         "us": {
-          "price_krw": 583,
+          "price_krw": 590,
           "price_local": 0.44,
           "currency": "USD",
           "store": "Kroger",
-          "fetched_at": "2026-12-13"
+          "fetched_at": "2026-12-15"
         },
         "jp": {
           "price_krw": 800,
@@ -37,23 +37,23 @@
           "currency": "JPY",
           "store": "AEON",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "cn": {
-          "price_krw": 495,
+          "price_krw": 500,
           "price_local": 2.5,
           "currency": "CNY",
           "store": "盒马",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "de": {
-          "price_krw": 358,
+          "price_krw": 360,
           "price_local": 0.25,
           "currency": "EUR",
           "store": "REWE",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "uk": {
           "price_krw": 754,
@@ -63,12 +63,12 @@
           "fetched_at": "2026-12-09"
         },
         "au": {
-          "price_krw": 390,
+          "price_krw": 389,
           "price_local": 0.45,
           "currency": "AUD",
           "store": "Coles",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         }
       }
     },
@@ -87,11 +87,11 @@
           "fetched_at": "2026-04-22"
         },
         "us": {
-          "price_krw": 371,
+          "price_krw": 376,
           "price_local": 0.28,
           "currency": "USD",
           "store": "Kroger",
-          "fetched_at": "2026-12-13"
+          "fetched_at": "2026-12-15"
         },
         "jp": {
           "price_krw": 200,
@@ -99,23 +99,23 @@
           "currency": "JPY",
           "store": "AEON",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "cn": {
-          "price_krw": 158,
+          "price_krw": 160,
           "price_local": 0.8,
           "currency": "CNY",
           "store": "盒马",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "de": {
-          "price_krw": 143,
+          "price_krw": 144,
           "price_local": 0.1,
           "currency": "EUR",
           "store": "REWE",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "uk": {
           "price_krw": 754,
@@ -130,7 +130,7 @@
           "currency": "AUD",
           "store": "Coles",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         }
       }
     },
@@ -149,11 +149,11 @@
           "fetched_at": "2026-04-22"
         },
         "us": {
-          "price_krw": 239,
-          "price_local": 0.18,
+          "price_krw": 1476,
+          "price_local": 1.1,
           "currency": "USD",
           "store": "Kroger",
-          "fetched_at": "2026-12-13"
+          "fetched_at": "2026-12-15"
         },
         "jp": {
           "price_krw": 200,
@@ -161,15 +161,15 @@
           "currency": "JPY",
           "store": "AEON",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "cn": {
-          "price_krw": 198,
+          "price_krw": 200,
           "price_local": 1.0,
           "currency": "CNY",
           "store": "盒马",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "de": {
           "price_krw": 115,
@@ -177,7 +177,7 @@
           "currency": "EUR",
           "store": "REWE",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "uk": {
           "price_krw": 754,
@@ -192,7 +192,7 @@
           "currency": "AUD",
           "store": "Coles",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         }
       }
     },
@@ -223,15 +223,15 @@
           "currency": "JPY",
           "store": "AEON",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "cn": {
-          "price_krw": 158,
+          "price_krw": 160,
           "price_local": 0.8,
           "currency": "CNY",
           "store": "盒马",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "de": {
           "price_krw": 86,
@@ -239,7 +239,7 @@
           "currency": "EUR",
           "store": "REWE",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "uk": {
           "price_krw": 754,
@@ -254,7 +254,7 @@
           "currency": "AUD",
           "store": "Coles",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         }
       }
     },
@@ -273,11 +273,11 @@
           "fetched_at": "2026-04-22"
         },
         "us": {
-          "price_krw": 729,
+          "price_krw": 738,
           "price_local": 0.55,
           "currency": "USD",
           "store": "Kroger",
-          "fetched_at": "2026-12-13"
+          "fetched_at": "2026-12-15"
         },
         "jp": {
           "price_krw": 440,
@@ -285,23 +285,23 @@
           "currency": "JPY",
           "store": "AEON",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "cn": {
-          "price_krw": 396,
+          "price_krw": 400,
           "price_local": 2.0,
           "currency": "CNY",
           "store": "盒马",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "de": {
-          "price_krw": 315,
+          "price_krw": 317,
           "price_local": 0.22,
           "currency": "EUR",
           "store": "REWE",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "uk": {
           "price_krw": 754,
@@ -311,12 +311,12 @@
           "fetched_at": "2026-12-09"
         },
         "au": {
-          "price_krw": 303,
+          "price_krw": 302,
           "price_local": 0.35,
           "currency": "AUD",
           "store": "Coles",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         }
       }
     },
@@ -347,23 +347,23 @@
           "currency": "JPY",
           "store": "AEON",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "cn": {
-          "price_krw": 297,
+          "price_krw": 300,
           "price_local": 1.5,
           "currency": "CNY",
           "store": "盒马",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "de": {
-          "price_krw": 215,
+          "price_krw": 216,
           "price_local": 0.15,
           "currency": "EUR",
           "store": "REWE",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "uk": {
           "price_krw": 754,
@@ -378,7 +378,7 @@
           "currency": "AUD",
           "store": "Coles",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         }
       }
     },
@@ -397,11 +397,11 @@
           "fetched_at": "2026-04-22"
         },
         "us": {
-          "price_krw": 2334,
-          "price_local": 1.76,
+          "price_krw": 2657,
+          "price_local": 1.98,
           "currency": "USD",
           "store": "Kroger",
-          "fetched_at": "2026-12-13"
+          "fetched_at": "2026-12-15"
         },
         "jp": {
           "price_krw": 720,
@@ -409,23 +409,23 @@
           "currency": "JPY",
           "store": "AEON",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "cn": {
-          "price_krw": 693,
+          "price_krw": 700,
           "price_local": 3.5,
           "currency": "CNY",
           "store": "盒马",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "de": {
-          "price_krw": 430,
+          "price_krw": 432,
           "price_local": 0.3,
           "currency": "EUR",
           "store": "REWE",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "uk": {
           "price_krw": 754,
@@ -435,12 +435,12 @@
           "fetched_at": "2026-12-09"
         },
         "au": {
-          "price_krw": 520,
+          "price_krw": 518,
           "price_local": 0.6,
           "currency": "AUD",
           "store": "Coles",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         }
       }
     },
@@ -459,11 +459,11 @@
           "fetched_at": "2026-04-22"
         },
         "us": {
-          "price_krw": 928,
+          "price_krw": 939,
           "price_local": 0.7,
           "currency": "USD",
           "store": "Kroger",
-          "fetched_at": "2026-12-13"
+          "fetched_at": "2026-12-15"
         },
         "jp": {
           "price_krw": 560,
@@ -471,23 +471,23 @@
           "currency": "JPY",
           "store": "AEON",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "cn": {
-          "price_krw": 495,
+          "price_krw": 500,
           "price_local": 2.5,
           "currency": "CNY",
           "store": "盒马",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "de": {
-          "price_krw": 402,
+          "price_krw": 403,
           "price_local": 0.28,
           "currency": "EUR",
           "store": "REWE",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "uk": {
           "price_krw": 754,
@@ -497,12 +497,12 @@
           "fetched_at": "2026-12-09"
         },
         "au": {
-          "price_krw": 390,
+          "price_krw": 389,
           "price_local": 0.45,
           "currency": "AUD",
           "store": "Coles",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         }
       }
     },
@@ -521,11 +521,11 @@
           "fetched_at": "2026-04-22"
         },
         "us": {
-          "price_krw": 371,
-          "price_local": 0.28,
+          "price_krw": 523,
+          "price_local": 0.39,
           "currency": "USD",
           "store": "Kroger",
-          "fetched_at": "2026-12-13"
+          "fetched_at": "2026-12-15"
         },
         "jp": {
           "price_krw": 800,
@@ -533,23 +533,23 @@
           "currency": "JPY",
           "store": "AEON",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "cn": {
-          "price_krw": 594,
+          "price_krw": 600,
           "price_local": 3.0,
           "currency": "CNY",
           "store": "盒马",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "de": {
-          "price_krw": 315,
+          "price_krw": 317,
           "price_local": 0.22,
           "currency": "EUR",
           "store": "REWE",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "uk": {
           "price_krw": 754,
@@ -564,7 +564,7 @@
           "currency": "AUD",
           "store": "Coles",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         }
       }
     },
@@ -583,11 +583,11 @@
           "fetched_at": "2026-04-22"
         },
         "us": {
-          "price_krw": 172,
+          "price_krw": 174,
           "price_local": 0.13,
           "currency": "USD",
           "store": "Kroger",
-          "fetched_at": "2026-12-13"
+          "fetched_at": "2026-12-15"
         },
         "jp": {
           "price_krw": 200,
@@ -595,23 +595,23 @@
           "currency": "JPY",
           "store": "AEON",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "cn": {
-          "price_krw": 198,
+          "price_krw": 200,
           "price_local": 1.0,
           "currency": "CNY",
           "store": "盒马",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "de": {
-          "price_krw": 143,
+          "price_krw": 144,
           "price_local": 0.1,
           "currency": "EUR",
           "store": "REWE",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "uk": {
           "price_krw": 754,
@@ -626,7 +626,7 @@
           "currency": "AUD",
           "store": "Coles",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         }
       }
     },
@@ -645,11 +645,11 @@
           "fetched_at": "2026-04-22"
         },
         "us": {
-          "price_krw": 371,
+          "price_krw": 376,
           "price_local": 0.28,
           "currency": "USD",
           "store": "Kroger",
-          "fetched_at": "2026-12-13"
+          "fetched_at": "2026-12-15"
         },
         "jp": {
           "price_krw": 440,
@@ -657,23 +657,23 @@
           "currency": "JPY",
           "store": "AEON",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "cn": {
-          "price_krw": 396,
+          "price_krw": 400,
           "price_local": 2.0,
           "currency": "CNY",
           "store": "盒马",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "de": {
-          "price_krw": 201,
+          "price_krw": 202,
           "price_local": 0.14,
           "currency": "EUR",
           "store": "REWE",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "uk": {
           "price_krw": 754,
@@ -688,7 +688,7 @@
           "currency": "AUD",
           "store": "Coles",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         }
       }
     },
@@ -707,11 +707,11 @@
           "fetched_at": "2026-04-22"
         },
         "us": {
-          "price_krw": 1313,
+          "price_krw": 1329,
           "price_local": 0.99,
           "currency": "USD",
           "store": "Kroger",
-          "fetched_at": "2026-12-13"
+          "fetched_at": "2026-12-15"
         },
         "jp": {
           "price_krw": 1440,
@@ -719,23 +719,23 @@
           "currency": "JPY",
           "store": "AEON",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "cn": {
-          "price_krw": 990,
+          "price_krw": 1000,
           "price_local": 5.0,
           "currency": "CNY",
           "store": "盒马",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "de": {
-          "price_krw": 645,
+          "price_krw": 648,
           "price_local": 0.45,
           "currency": "EUR",
           "store": "REWE",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "uk": {
           "price_krw": 754,
@@ -745,12 +745,12 @@
           "fetched_at": "2026-12-09"
         },
         "au": {
-          "price_krw": 693,
+          "price_krw": 691,
           "price_local": 0.8,
           "currency": "AUD",
           "store": "Coles",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         }
       }
     },
@@ -769,11 +769,11 @@
           "fetched_at": "2026-04-22"
         },
         "us": {
-          "price_krw": 822,
+          "price_krw": 832,
           "price_local": 0.62,
           "currency": "USD",
           "store": "Kroger",
-          "fetched_at": "2026-12-13"
+          "fetched_at": "2026-12-15"
         },
         "jp": {
           "price_krw": 1040,
@@ -781,23 +781,23 @@
           "currency": "JPY",
           "store": "AEON",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "cn": {
-          "price_krw": 891,
+          "price_krw": 900,
           "price_local": 4.5,
           "currency": "CNY",
           "store": "盒马",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "de": {
-          "price_krw": 545,
+          "price_krw": 547,
           "price_local": 0.38,
           "currency": "EUR",
           "store": "REWE",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         },
         "uk": {
           "price_krw": 754,
@@ -807,12 +807,12 @@
           "fetched_at": "2026-12-09"
         },
         "au": {
-          "price_krw": 563,
+          "price_krw": 562,
           "price_local": 0.65,
           "currency": "AUD",
           "store": "Coles",
           "source": "manual/2026-04",
-          "fetched_at": "2026-12-14"
+          "fetched_at": "2026-12-15"
         }
       }
     }
