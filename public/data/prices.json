@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:10:38+00:00Z",
+  "updated_at": "2026-12-19T23:47:14+00:00Z",
   "is_sample": false,
   "exchange_rates": {
     "AUD": 870,
@@ -397,8 +397,8 @@
           "fetched_at": "2026-04-22"
         },
         "us": {
-          "price_krw": 1184,
-          "price_local": 0.88,
+          "price_krw": 2367,
+          "price_local": 1.76,
           "currency": "USD",
           "store": "Kroger",
           "fetched_at": "2026-12-19"
